@@ -32,7 +32,6 @@ app.get('/', (req, res) => {
   res.send(`
     <h2>${APP_NAME} — Versi ${APP_VERSION}</h2>
     <p>Status Aplikasi: <b>Running</b></p>
-    <P>test</p>
     <ul>
       <li><b>Secret (API_SECRET):</b> ${secretStatus}</li>
       <li><b>Database (DATABASE_URL):</b> ${dbStatus}</li>

@@ -1,0 +1,12 @@
+{
+  "name": "demo-northflank-backend",
+  "version": "1.0.0",
+  "description": "Aplikasi web backend sederhana untuk demo PaaS Northflank",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
